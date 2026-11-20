@@ -11,7 +11,7 @@
 
 ## Stack
 
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](#) [![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white)](#) [![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](#) [![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)](#) [![Julia](https://img.shields.io/badge/-Julia-9558B2?style=flat-square&logo=julia&logoColor=white)](#) [![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](#) [![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#) [![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white)](#) [![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](#) [![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](#) [![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](#) [![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](#) [![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white)](#) [![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](#) [![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)](#) [![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)](#) [![Julia](https://img.shields.io/badge/-Julia-9558B2?style=flat-square&logo=julia&logoColor=white)](#) [![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](#) [![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#) [![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white)](#) [![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](#) [![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](#) [![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](#) [![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](#)
 
 [![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](#) [![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](#) [![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white)](#) [![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](#) [![XGBoost](https://img.shields.io/badge/-XGBoost-337AB7?style=flat-square&logoColor=white)](#) [![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](#) [![SciPy](https://img.shields.io/badge/-SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)](#) [![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](#) [![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat-square&logoColor=white)](#) [![Seaborn](https://img.shields.io/badge/-Seaborn-4C72B0?style=flat-square&logoColor=white)](#) [![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)](#) [![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)](#) [![Selenium](https://img.shields.io/badge/-Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)](#) [![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](#)
 
@@ -35,18 +35,19 @@
 
 ## Open Source
 
-Fixes merged into software other people run every day - shipped upstream, not forked.
+Work carried through review by the maintainers who own the code, into software other people run in production.
 
-- **[Apache Airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - the orchestrator behind much of the world's data infrastructure. Hardened the public REST API against input that used to slip through, brought the permission reference back in line with the endpoints that actually exist, and cleared sort options out of the web UI that had never worked in the first place, so the teams running it stop debugging behaviour that was never documented. **Shipped in `apache-airflow-providers-fab 3.10.2rc1`**, with a fix for labels rendering as raw translation keys approved and a task-instance paging fix in review.
-- **[lichess](https://github.com/lichess-org/lila/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - free chess for millions of players. Corrected how the board resolves Chess960 and Atomic edge cases, and made the editor, keyboard entry, and coordinate settings behave the way players already expect them to. **Live on lichess.org.**
-- **[n8n](https://github.com/n8n-io/n8n/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - workflow automation for teams that would rather not write the glue. Fixed a paging bug that handed back the same records over and over while putting the rest out of reach, and closed gaps where the editor fell back to English for everyone else. **Shipped in `n8n@2.37.0` and `n8n@2.45.0`.**
+- **[Apache Airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - the orchestrator behind much of the world's data infrastructure. Hardened the public REST API against input it used to accept, brought the permission reference back in line with the endpoints that actually exist, and worked through the web UI: dead sort options removed, untranslated labels repaired, and icon-only buttons given the text a screen reader needs to announce them. **Shipped in Airflow 3.4.0 and the FAB provider releases.**
+- **[n8n](https://github.com/n8n-io/n8n/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - workflow automation for teams who would rather not write the glue. Carried the editor from partly translated to translated - placeholders, toasts, tooltips, table headers, the source-control and community-package modals, the AI builder and the Assistant now speak the language the user chose instead of falling back to English - and fixed a paging bug that served the same records repeatedly while leaving the rest unreachable. **Shipped continuously from 2.37 through the 3.0 major and on into 3.3.**
+- **[lichess](https://github.com/lichess-org/lila/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - free chess for millions of players. Corrected how the board resolves Chess960 and Atomic edge cases, kept the editor, keyboard entry and coordinate preferences behaving the way players already expect, and made the app page legible to search engines. **Live on lichess.org.**
+- **[vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3APushkal-Gupta)** - the inference engine behind a large share of open-model deployments. Working in its Rust frontend on OpenAI API compatibility and tokenizer correctness: parameter values the API permits but the server rejected, prompts whose token IDs end mid-character, and word bans that byte-level BPE let slip. **In review.**
 
 ## Projects
 
 - **[micrograd](https://github.com/Pushkal-Gupta/micrograd)** - scalar autograd engine built from scratch; the chain rule walked backwards over a DAG.
 - **[NumPy-only Neural Net](https://github.com/Pushkal-Gupta/Numpy-only-Neural-Net)** - nets in pure NumPy, hand-derived gradients, no framework; ends on ECG transfer learning.
 - **[ImageLab](https://github.com/Pushkal-Gupta/Julia)** *(Julia)* - classical computer vision from scratch, operator by operator. 1530 tests.
-- **[EnergyMem](https://github.com/Pushkal-Gupta/EnergyMem-An-Energy-Based-Associative-Memory-Architecture-for-Autonomous-Agents)** - agent memory as convergence in a learned energy landscape.
+- **[EnergyMem](https://github.com/Pushkal-Gupta/EnergyMem-An-Energy-Based-Associative-Memory-Architecture-for-Autonomous-Agents)** - agent memory as convergence in a learned energy landscape. Latest release: [v1.0.0, Dense Retrieval Is Degenerate Associative Memory](https://github.com/Pushkal-Gupta/EnergyMem-An-Energy-Based-Associative-Memory-Architecture-for-Autonomous-Agents/releases/tag/v1.0.0).
 - **[Sensor Drift & Data Poisoning](https://github.com/Pushkal-Gupta/Sensor-Drift-and-Data-Poisoning-in-IoT-Sensor-Networks)** - fog layer telling benign drift from adversarial injection.
 - **[IMU Assistance-Dog Alert](https://github.com/Pushkal-Gupta/IMU-Based-Assistance-Dog-Alert-Verification-and-Emergency-Escalation-System)** - collar that verifies a seizure-alert and escalates it.
 - **[Fog-Based Vehicle Monitoring](https://github.com/Pushkal-Gupta/Fog-Based-Vehicle-Monitoring)** - edge-fog-cloud health; millisecond decisions stay local.
@@ -55,20 +56,15 @@ Fixes merged into software other people run every day - shipped upstream, not fo
 - **[AI Web Scraper](https://github.com/Pushkal-Gupta/Web-Scraper-AI)** - prompt-driven extraction on a local Llama 3.1.
 - **[PG Suite](https://pushkalgupta.com)** - PGHub (4,500+ DSA problems), PG.Chess, PG.Play, blog.
 
+## GitHub Activity
+
+![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=Pushkal-Gupta&hide_border=true)
+
 ## Writing
 
 First-principles essays on AI, intelligence, power, and work.
 
-[![Medium](https://img.shields.io/badge/-Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@pushkalgupta) [![Substack](https://img.shields.io/badge/-Substack-FF6719?style=flat-square&logo=substack&logoColor=white)](https://substack.com/@pushkalgupta)
-
-## Stats
-
-<a href="https://github.com/Pushkal-Gupta"><img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pushkal-Gupta&theme=tokyonight" alt="Stats" /></a>
-<a href="https://github.com/Pushkal-Gupta"><img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pushkal-Gupta&theme=tokyonight" alt="Most-committed languages" /></a>
-<a href="https://github.com/Pushkal-Gupta"><img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Pushkal-Gupta&theme=tokyonight&utcOffset=5.5" alt="Productive time" /></a>
-
-<!-- Snake animation: needs .github/workflows/snake.yml to have run once (creates the "output" branch). -->
-[![Snake](https://raw.githubusercontent.com/Pushkal-Gupta/Pushkal-Gupta/output/snake.svg)](https://github.com/Pushkal-Gupta)
+[![Medium](https://img.shields.io/badge/-Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@pushkalgupta) [![Substack](https://img.shields.io/badge/-Substack-FF6719?style=flat-square&logo=substack&logoColor=white)](https://substack.com/@pushkalgupta) [![Blog](https://img.shields.io/badge/-Blog-0E7490?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzMiI%2BPGcgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA0IEwzIDI4IE0zIDQgTDEwLjUgNCBRMTUuNSA0IDE1LjUgMTAgUTE1LjUgMTYgMTAuNSAxNiBMMyAxNiIvPjxwYXRoIGQ9Ik0zMyA5LjUgUTMzIDQgMjcgNCBRMjAuNSA0IDIwLjUgMTEuNSBMMjAuNSAyMC41IFEyMC41IDI4IDI3IDI4IFEzMyAyOCAzMyAyMi41IEwzMyAxOC41IEwyNy41IDE4LjUiLz48L2c%2BPC9zdmc%2BCg%3D%3D)](https://blog.pushkalgupta.com/)
 
 ## Connect
 
