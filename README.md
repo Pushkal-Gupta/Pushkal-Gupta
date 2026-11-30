@@ -35,26 +35,26 @@
 
 ## Open Source
 
-Work carried through review by the maintainers who own the code, into software other people run in production.
+Patches for tools I use myself, reviewed by the people who maintain them.
 
-- **[Apache Airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - the orchestrator behind much of the world's data infrastructure. Hardened the public REST API against input it used to accept, brought the permission reference back in line with the endpoints that actually exist, and worked through the web UI: dead sort options removed, untranslated labels repaired, and icon-only buttons given the text a screen reader needs to announce them. **Shipped in Airflow 3.4.0 and the FAB provider releases.**
-- **[n8n](https://github.com/n8n-io/n8n/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - workflow automation for teams who would rather not write the glue. Carried the editor from partly translated to translated - placeholders, toasts, tooltips, table headers, the source-control and community-package modals, the AI builder and the Assistant now speak the language the user chose instead of falling back to English - and fixed a paging bug that served the same records repeatedly while leaving the rest unreachable. **Shipped continuously from 2.37 through the 3.0 major and on into 3.3.**
-- **[lichess](https://github.com/lichess-org/lila/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - free chess for millions of players. Corrected how the board resolves Chess960 and Atomic edge cases, kept the editor, keyboard entry and coordinate preferences behaving the way players already expect, and made the app page legible to search engines. **Live on lichess.org.**
-- **[vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3APushkal-Gupta)** - the inference engine behind a large share of open-model deployments. Working in its Rust frontend on OpenAI API compatibility and tokenizer correctness: parameter values the API permits but the server rejected, prompts whose token IDs end mid-character, and word bans that byte-level BPE let slip. **In review.**
+- **[Apache Airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - the scheduler a lot of data teams run on. Tightened validation on the REST API, fixed an API reference that listed endpoints which no longer exist, and cleaned up the UI: dead sort options, labels showing raw translation keys, icon-only buttons with nothing for a screen reader to read out. **In Airflow 3.4.0 and the FAB provider releases.**
+- **[n8n](https://github.com/n8n-io/n8n/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - workflow automation. Took the editor from partly translated to translated: placeholders, toasts, tooltips, table headers, the source control modals, the AI builder, the Assistant. Also fixed a PagerDuty paging bug that kept returning the same records and left the rest unreachable. **Shipped from 2.37 through 3.0 and into 3.3.**
+- **[lichess](https://github.com/lichess-org/lila/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)** - free online chess. Fixed Chess960 castling and Atomic promotion edge cases, and sorted out the board editor, keyboard entry, and coordinate settings. **Live on lichess.org.**
+- **[vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3APushkal-Gupta)** - inference server for open models. Work in the Rust frontend, mostly bringing it back in line with the Python path: batched prompt caps, dotted Kimi K2 tool names kept whole, `max_output_tokens` above `max_model_len` rejected, `top_p=0` accepted as the OpenAI API allows, prompts whose token IDs end mid-character, bad words slipping past byte-level BPE. **[Merged](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Amerged)**, with [more in review](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3APushkal-Gupta+is%3Aopen).
 
 ## Projects
 
 - **[micrograd](https://github.com/Pushkal-Gupta/micrograd)** - scalar autograd engine built from scratch; the chain rule walked backwards over a DAG.
 - **[NumPy-only Neural Net](https://github.com/Pushkal-Gupta/Numpy-only-Neural-Net)** - nets in pure NumPy, hand-derived gradients, no framework; ends on ECG transfer learning.
-- **[ImageLab](https://github.com/Pushkal-Gupta/Julia)** *(Julia)* - classical computer vision from scratch, operator by operator. 1530 tests.
-- **[EnergyMem](https://github.com/Pushkal-Gupta/EnergyMem-An-Energy-Based-Associative-Memory-Architecture-for-Autonomous-Agents)** - agent memory as convergence in a learned energy landscape. Latest release: [v1.0.0, Dense Retrieval Is Degenerate Associative Memory](https://github.com/Pushkal-Gupta/EnergyMem-An-Energy-Based-Associative-Memory-Architecture-for-Autonomous-Agents/releases/tag/v1.0.0).
+- **[ImageLab](https://github.com/Pushkal-Gupta/Julia)** *(Julia)* - classical computer vision from scratch, operator by operator, each one tested against a reference.
+- **[EnergyMem](https://github.com/Pushkal-Gupta/EnergyMem-An-Energy-Based-Associative-Memory-Architecture-for-Autonomous-Agents)** - how an agent should retrieve its own long-term memory: recall as convergence in an energy landscape instead of top-k embedding search. Dense retrieval turns out to be the degenerate case, and what actually earns its keep is a model of what follows what.
 - **[Sensor Drift & Data Poisoning](https://github.com/Pushkal-Gupta/Sensor-Drift-and-Data-Poisoning-in-IoT-Sensor-Networks)** - fog layer telling benign drift from adversarial injection.
 - **[IMU Assistance-Dog Alert](https://github.com/Pushkal-Gupta/IMU-Based-Assistance-Dog-Alert-Verification-and-Emergency-Escalation-System)** - collar that verifies a seizure-alert and escalates it.
 - **[Fog-Based Vehicle Monitoring](https://github.com/Pushkal-Gupta/Fog-Based-Vehicle-Monitoring)** - edge-fog-cloud health; millisecond decisions stay local.
 - **[Graph-Based Location Privacy](https://github.com/Pushkal-Gupta/Graph-based_Location-Privacy-IoT)** - five privacy algorithms on GeoLife GPS traces.
 - **[Semiconductor Yield & Defect](https://github.com/Pushkal-Gupta/Semiconductor-Data-Analysis)** - SECOM failure prediction, WM-811K defect-map CNN.
 - **[AI Web Scraper](https://github.com/Pushkal-Gupta/Web-Scraper-AI)** - prompt-driven extraction on a local Llama 3.1.
-- **[PG Suite](https://pushkalgupta.com)** - PGHub (4,500+ DSA problems), PG.Chess, PG.Play, blog.
+- **[PG Suite](https://pushkalgupta.com)** - PGHub, a DSA learning platform with its own judge, plus PG.Chess, PG.Play, and the blog.
 
 ## GitHub Activity
 
