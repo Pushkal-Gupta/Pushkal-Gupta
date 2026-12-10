@@ -49,7 +49,7 @@ Patches for tools I use myself, reviewed by the people who maintain them.
 
 ## Research
 
-- **[Ageing or Attack: Cause-Aware Learning for Safe Self-Calibration Under Disguised Sensor Poisoning](https://doi.org/10.1016/j.array.2026.101613)** - first author, Elsevier *Array*, December 2026, article 101613, open access. Telling genuine sensor ageing apart from poisoning dressed up to look like drift, so a device recalibrates when it should and holds off when it should not.
+- **[Ageing or Attack: Cause-Aware Learning for Safe Self-Calibration Under Disguised Sensor Poisoning](https://doi.org/10.1016/j.array.2026.101613)** - first author, Elsevier *Array*, December 2026, article 101613, open access. Telling genuine sensor ageing apart from poisoning dressed up to look like drift, so a device recalibrates when it should and holds off when it should not. [Code and experiments](https://github.com/Pushkal-Gupta/Sensor-Drift-and-Data-Poisoning-in-IoT-Sensor-Networks).
 
 ## GitHub Activity
 
